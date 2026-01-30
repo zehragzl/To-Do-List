@@ -1,3 +1,0 @@
-src/Main/Main.java
-src/Tasks/Task.java
-src/Tasks/TaskManager.java

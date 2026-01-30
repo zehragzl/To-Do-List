@@ -1,14 +1,12 @@
 SRC = src
 BUILD = build
 
-collect:
-	find $(SRC) -name "*.java" > sources.txt
-
-build: collect
-	javac -d $(BUILD) @sources.txt
+build:
+	mkdir -p $(BUILD)
+	find $(SRC) -name "*.java" -exec javac -d $(BUILD) {} +
 
 run: build
 	java -cp $(BUILD) Main.Main
 
 clean:
-	rm -rf $(BUILD) sources.txt
+	rm -rf $(BUILD)

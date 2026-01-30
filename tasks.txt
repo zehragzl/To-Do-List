@@ -1,2 +1,1 @@
-1 : Kitap oku  
-2 : Spor yap X
+Spor|2|0
